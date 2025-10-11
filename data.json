@@ -1,0 +1,392 @@
+{
+  "evaluationCriteria": {
+    "technicalRequirements": {
+      "title": "Technical/Implementation Requirements",
+      "requirements": [
+        "Frontend & backend separation: e.g. React for frontend, Node.js for backend, or appropriate technologies per module.",
+        "Modules should integrate (e.g. HR data could feed into payroll and even marketing offers; learning bot knowledge base could integrate with document requests).",
+        "For the marketing module: only HTML, CSS, JS, PHP for relevant parts (template building, animations).",
+        "Face recognition and location verification in the HR module.",
+        "PDF generation capability in the learning module.",
+        "Data tracking and analytics in all modules (attendance, website visits, product sales)."
+      ]
+    },
+    "goalsDeliverables": {
+      "title": "Goals & Deliverables",
+      "goals": [
+        "A working prototype/MVP that implements all four modules (or at least core functions of each).",
+        "Clean UI/UX for each module.",
+        "Admin dashboards & student/employee interfaces.",
+        "Documentation: how to deploy, how modules integrate, how to use each module.",
+        "Demonstration: show scenarios: employee checks in by face, business client gets their website template, student uses the bot when mentor is offline, retail shop generates bills and tracks stock."
+      ]
+    },
+    "judgingRubric": {
+      "round1": {
+        "title": "Round 1 – Idea Screening (30% Weightage)",
+        "criteria": [
+          {
+            "name": "Problem Understanding",
+            "description": "Clarity in identifying the challenge, relevance to the chosen track",
+            "weight": "10%"
+          },
+          {
+            "name": "Innovation & Uniqueness", 
+            "description": "Novelty of idea compared to existing approaches",
+            "weight": "10%"
+          },
+          {
+            "name": "Feasibility",
+            "description": "Practicality of approach and dataset suitability",
+            "weight": "5%"
+          },
+          {
+            "name": "Presentation & Communication",
+            "description": "Ability to articulate idea clearly and confidently",
+            "weight": "5%"
+          }
+        ]
+      },
+      "round2": {
+        "title": "Round 2 – Prototype Evaluation (70% Weightage)",
+        "criteria": [
+          {
+            "name": "Technical Implementation",
+            "description": "Functionality, coding quality, and integration of datasets",
+            "weight": "20%"
+          },
+          {
+            "name": "Performance & Accuracy",
+            "description": "Key metrics like detection rate, latency, prediction accuracy, efficiency",
+            "weight": "15%"
+          },
+          {
+            "name": "Scalability & Robustness",
+            "description": "Adaptability for real-world/enterprise use, handling edge cases",
+            "weight": "15%"
+          },
+          {
+            "name": "User Experience (UX/UI)",
+            "description": "Usability, clarity of dashboards, ease of interaction",
+            "weight": "10%"
+          },
+          {
+            "name": "Industry Impact & Relevance",
+            "description": "Potential adoption, alignment with current industry problems",
+            "weight": "10%"
+          }
+        ]
+      }
+    }
+  },
+  "problemStatements": [
+    {
+      "id": "ps001",
+      "title": "Ransomware Detection & Containment System",
+      "description": "Theme: Endpoint Security & Response\nProblem Statement:\nDesign an intelligent ransomware detection system that can identify abnormal file encryption activity and automatically isolate infected endpoints to prevent network-wide spread.\nRequirements:\nMonitor filesystem activity for encryption patterns\nDetect abnormal CPU/disk usage and unauthorized file access\nImplement automated containment (e.g., network isolation or process kill)\nUse ML anomaly detection for real-time ransomware behavior recognition\nProvide centralized dashboard for alerts and containment logs\nBonus Challenges:\nImplement sandbox analysis for unknown executables\nIntegrate with SIEM systems (e.g., Splunk/ELK)\nSimulate ransomware attacks safely for testing detection accuracy",
+      "maxSelections": 2,
+      "category": "Endpoint Security",
+      "difficulty": null,
+      "technologies": []
+    },
+    {
+      "id": "ps002",
+      "title": "Automated Vulnerability Testing (OWASP Top 10)",
+      "description": "Theme: Web Application Security\nProblem Statement:\nBuild an automated vulnerability scanner that tests web applications for the OWASP Top 10 vulnerabilities and generates detailed reports with fix recommendations.\nRequirements:\nScan for SQL injection, XSS, CSRF, insecure deserialization, etc.\nSupport both authenticated and unauthenticated scans\nGenerate detailed vulnerability reports with severity and fix suggestions\nImplement scheduling for periodic scans\nProvide dashboard with vulnerability statistics per application\nBonus Challenges:\nIntegrate with DevSecOps pipelines\nImplement REST/GraphQL API scanning\nSupport automated retesting after fixes",
+      "maxSelections": 2,
+      "category": "Web Application Security",
+      "difficulty": null,
+      "technologies": []
+    },
+    {
+      "id": "ps003",
+      "title": "Secure File Sharing Platform",
+      "description": "Theme: Data Confidentiality & Access Control\nProblem Statement:\nDevelop an end-to-end encrypted file sharing system that ensures only authorized recipients can view or download shared files, even if the storage server is compromised.\nRequirements:\nImplement client-side encryption using AES/RSA\nUser authentication and access control (link expiry, revoke access)\nStore files securely with metadata encryption\nSupport sharing via temporary access tokens\nMaintain activity logs for audit purposes\nBonus Challenges:\nIntegrate blockchain for immutable access logs\nSupport large file uploads with chunked encryption\nAdd watermarking and access tracking",
+      "maxSelections": 2,
+      "category": "Data Security",
+      "difficulty": null,
+      "technologies": []
+    },
+    {
+      "id": "ps004",
+      "title": "Zero Trust Architecture using Industry Standards",
+      "description": "Theme: Network Access Security\nProblem Statement:\nImplement a Zero Trust Network (ZTN) framework that enforces continuous authentication and authorization using standards like OAuth2.0, OpenID Connect, and FIDO2.\nRequirements:\nContinuous verification of user identity, device health, and context\nImplement micro-segmentation to control internal access\nSupport adaptive access control (location, device, behavior)\nLog all access attempts for auditing\nProvide centralized policy engine for access control\nBonus Challenges:\nIntegrate AI-driven risk scoring for adaptive policy decisions\nSupport hardware-based authentication (YubiKey/FIDO2)\nSimulate an enterprise network environment for testing",
+      "maxSelections": 2,
+      "category": "Network Security",
+      "difficulty": null,
+      "technologies": []
+    },
+    {
+      "id": "ps005",
+      "title": "Digital Forensics & Incident Analysis Tool",
+      "description": "Theme: Post-Incident Investigation\nProblem Statement:\nBuild a digital forensics tool to extract, analyze, and recover evidence from compromised systems. The system should support metadata extraction, deleted file recovery, and log correlation.\nRequirements:\nExtract metadata (timestamps, file owners, access info)\nRecover deleted or partially corrupted files\nAnalyze system logs for malicious activities\nGenerate investigation timeline automatically\nExport evidence reports for legal documentation\nBonus Challenges:\nImplement hash comparison for file integrity verification\nIntegrate with Volatility for memory forensics\nSupport multi-disk or image-based investigations",
+      "maxSelections": 2,
+      "category": "Digital Forensics",
+      "difficulty": null,
+      "technologies": []
+    },
+    {
+      "id": "ps006",
+      "title": "Credential Stuffing Prevention System",
+      "description": "Theme: Authentication Security\nProblem Statement:\nCreate a detection and prevention system for credential stuffing attacks using behavioral analytics and anomaly detection.\nRequirements:\nDetect repeated login attempts with known credential patterns\nImplement IP/device fingerprinting\nIntegrate CAPTCHA or MFA after suspicious activity\nProvide real-time alerts and blocking\nMaintain audit trail of detected incidents\nBonus Challenges:\nTrain ML models using known credential stuffing datasets\nIntegrate with threat intelligence feeds\nVisualize login anomalies on a heatmap dashboard",
+      "maxSelections": 2,
+      "category": "Authentication Security",
+      "difficulty": null,
+      "technologies": []
+    },
+    {
+      "id": "ps007",
+      "title": "Honeypot Trap Detection Framework",
+      "description": "Theme: Intrusion Deception Systems\nProblem Statement:\nDevelop a honeypot system that detects and logs unauthorized access attempts, analyzes attacker behavior, and sends alerts to administrators.\nRequirements:\nDeploy multiple honeypots (SSH, HTTP, FTP, etc.)\nLog attacker commands, IP, and timestamps\nAnalyze attack patterns and generate behavior profiles\nAlert administrators in real time via dashboard or email\nImplement visualization for attack trends\nBonus Challenges:\nIntegrate ML for attack classification (bot, script, human)\nGenerate fake data environments to mislead attackers\nCorrelate honeypot data with firewall logs",
+      "maxSelections": 2,
+      "category": "Intrusion Detection",
+      "difficulty": null,
+      "technologies": []
+    },
+    {
+      "id": "ps008",
+      "title": "Network Analysis and Anomaly Detection using AI",
+      "description": "Theme: Intelligent Network Monitoring\nProblem Statement:\nDevelop an AI-powered system that monitors real-time network traffic and detects anomalies, potential intrusions, or data exfiltration attempts.\nRequirements:\nCapture live network packets and extract features\nUse ML algorithms for anomaly detection\nClassify normal vs malicious traffic\nProvide dashboards for visualization (traffic flow, protocol stats)\nSupport alerts on detected anomalies\nBonus Challenges:\nIntegrate with SNMP or NetFlow for enterprise monitoring\nImplement explainable AI to justify anomaly decisions\nSimulate DDoS or port scan attacks for testing",
+      "maxSelections": 2,
+      "category": "Network Monitoring",
+      "difficulty": null,
+      "technologies": []
+    },
+    {
+      "id": "ps009",
+      "title": "Community Unit Hub (Discord-style App)",
+      "description": "Theme: Social Collaboration Platform\nProblem Statement:\nDevelop an Android application that acts as a digital community hub for clubs or groups, allowing chat, voice, and event collaboration similar to Discord.\nRequirements:\nCreate chat channels and voice rooms\nImplement real-time messaging with Firebase or WebSocket\nUser roles and permissions for admins/moderators\nEvent scheduling and notifications\nSupport file/image sharing within groups\nBonus Challenges:\nIntegrate AI chatbot for Q&A or moderation\nAdd voice-to-text transcription for accessibility\nImplement message encryption for privacy",
+      "maxSelections": 2,
+      "category": "Mobile Development",
+      "difficulty": null,
+      "technologies": []
+    },
+    {
+      "id": "ps010",
+      "title": "AR Indoor and Outdoor Navigation App",
+      "description": "Theme: Augmented Reality Navigation\nProblem Statement:\nBuild an Android AR app that helps users navigate both indoor and outdoor environments using real-world overlays and 3D path guidance.\nRequirements:\nUse ARCore for 3D navigation overlays\nIntegrate GPS for outdoor navigation\nUse Wi-Fi or Bluetooth beacons for indoor positioning\nDisplay arrows and labels in AR view\nInclude search for specific rooms, buildings, or points of interest\nBonus Challenges:\nAdd voice-assisted navigation\nEnable multi-floor navigation\nSupport offline maps and routes caching",
+      "maxSelections": 2,
+      "category": "AR/VR Development",
+      "difficulty": null,
+      "technologies": []
+    },
+    {
+      "id": "ps011",
+      "title": "Secure File Vault using Android Keystore",
+      "description": "Theme: Mobile Data Security\nProblem Statement:\nCreate a secure file vault app that encrypts user files using Android Keystore, ensuring data protection even if the device is rooted or stolen.\nRequirements:\nEncrypt/decrypt files using Keystore keys\nBiometric (fingerprint/face) authentication for access\nPrevent screenshots and background recording\nSecure file deletion (overwrite and remove traces)\nDisplay file access logs\nBonus Challenges:\nIntegrate Google Drive/Dropbox backup with encrypted sync\nSupport decoy password for stealth mode\nDetect and alert on root/jailbreak attempts",
+      "maxSelections": 2,
+      "category": "Mobile Security",
+      "difficulty": null,
+      "technologies": []
+    },
+    {
+      "id": "ps012",
+      "title": "Threat Simulation Training App",
+      "description": "Theme: Cyber Awareness & Training\nProblem Statement:\nDesign an Android app that simulates real-world cybersecurity attack scenarios to train users in identifying phishing, malware, and social engineering threats.\nRequirements:\nInteractive phishing email and message simulations\nScore-based evaluation for each simulation\nEducational feedback after each attempt\nAdmin panel for generating new training scenarios\nTrack user progress and awareness improvement\nBonus Challenges:\nIntegrate AR for physical security awareness scenarios\nImplement gamified leaderboard system\nGenerate phishing templates using AI",
+      "maxSelections": 2,
+      "category": "Cyber Training",
+      "difficulty": null,
+      "technologies": []
+    },
+    {
+      "id": "ps013",
+      "title": "NFT Marketplace",
+      "description": "Theme: Digital Asset Trading\nProblem Statement:\nBuild a decentralized NFT marketplace where users can mint, buy, sell, and trade digital assets securely using blockchain.\nRequirements:\nSmart contracts for minting and transferring NFTs\nUser wallet integration (MetaMask or WalletConnect)\nDisplay NFT metadata (image, price, owner, history)\nImplement royalties for creators\nTransaction history and verification on blockchain\nBonus Challenges:\nEnable cross-chain NFT trading\nIntegrate AI for NFT valuation or trend prediction\nAdd lazy minting for gas optimization",
+      "maxSelections": 2,
+      "category": "Blockchain Development",
+      "difficulty": null,
+      "technologies": []
+    },
+    {
+      "id": "ps014",
+      "title": "File Integrity Checker using Blockchain",
+      "description": "Theme: Data Authenticity Verification\nProblem Statement:\nDevelop a blockchain-based system that verifies the integrity of files by storing their hash values immutably on a distributed ledger.\nRequirements:\nGenerate SHA-256 or SHA-3 hash for uploaded files\nRecord hash on blockchain (Ethereum/Polygon)\nVerify file authenticity by comparing hash values\nDisplay transaction logs and verification results\nProvide API endpoints for integration\nBonus Challenges:\nSupport batch verification and scheduled checks\nIntegrate IPFS for decentralized file storage\nImplement tamper alert notifications",
+      "maxSelections": 2,
+      "category": "Blockchain Security",
+      "difficulty": null,
+      "technologies": []
+    },
+    {
+      "id": "ps015",
+      "title": "Supply Chain Transparency using Blockchain",
+      "description": "Theme: Logistics & Traceability\nProblem Statement:\nCreate a blockchain-powered system for tracking products from manufacturing to delivery, ensuring transparency and authenticity in the supply chain.\nRequirements:\nEach product batch recorded as a blockchain transaction\nRole-based access (supplier, distributor, retailer, consumer)\nQR code tracking for every stage\nImmutable logs of movement, timestamp, and handlers\nReal-time dashboard for product traceability\nBonus Challenges:\nIntegrate IoT sensors for automatic data updates\nUse smart contracts for automated payments\nVisualize supply chain flow with 3D/AR interface",
+      "maxSelections": 2,
+      "category": "Supply Chain",
+      "difficulty": null,
+      "technologies": []
+    },
+    {
+      "id": "ps016",
+      "title": "Defending AI Against Prompt Injection",
+      "description": "Background: Generative AI is widely used, but prompt injection attacks can trick models into revealing confidential data or bypassing restrictions.\nChallenge: Build a real-time prompt injection detection & defense system that filters harmful prompts without blocking normal user input.\nExpected Outcome: A middleware/API wrapper for LLMs that flags or blocks malicious prompts in <200ms.\nDatasets:\nAdvBench – adversarial prompt dataset (https://huggingface.co/datasets/walledai/AdvBench)\nJailbreakBench – misuse/jailbreak behaviors (https://jailbreakbench.github.io/)\nSafety Prompts Data Catalogue (https://safetyprompts.com/)",
+      "maxSelections": 2,
+      "category": "AI Security",
+      "difficulty": null,
+      "technologies": []
+    },
+    {
+      "id": "ps017",
+      "title": "Deepfake Shield for Real-Time Identity Verification",
+      "description": "Background: Deepfakes are used in fraudulent banking calls, KYC bypass, and misinformation campaigns. Current detection is mostly offline.\nChallenge: Build a real-time multimodal deepfake detector (voice + video + behavior analysis).\nExpected Outcome: Verification layer for live video calls or financial KYC workflows.\nDatasets:\nFace Forensics++ – https://github.com/ondyari/FaceForensics\nASVspoof 2019 – https://www.asvspoof.org/\nDeep Fake Detection Challenge (DFDC) – https://ai.meta.com/datasets/dfdc/",
+      "maxSelections": 2,
+      "category": "ML Security",
+      "difficulty": null,
+      "technologies": []
+    },
+    {
+      "id": "ps018",
+      "title": "Machine Learning-based Encrypted Traffic Anomaly Detection",
+      "description": "Build a solution that applies unsupervised machine learning (e.g., clustering, autoencoders) to detect anomalies in encrypted network traffic metadata (packet sizes, timing, frequency) without decrypting the payload, helping to spot malicious behaviors like data exfiltration or command-and-control (C2) communication.\nObjective:\nApply AI/ML to detect threats in encrypted environments where traditional signature-based detection fails.\nInput:\nEncrypted network traffic (PCAP files), connection metadata.\nOutput:\nAnomaly score, flagged suspicious sessions, visualization of traffic patterns.\nBonus:\nSelf-learning model that improves detection accuracy over time.",
+      "maxSelections": 2,
+      "category": "Network Security",
+      "difficulty": null,
+      "technologies": []
+    },
+ 
+    {
+      "id": "ps019",
+      "title": "Digital Forensics – Hidden File Finder",
+      "description": "Create a tool that scans a given directory or disk image for hidden files, deleted files, or steganography images using basic forensic techniques (e.g., file signature analysis, carving).\nObjective:\nHelp beginners practice digital forensics skills.\nInput:\nDisk image (.img) or folder with files (some intentionally hidden).\nOutput:\nList of recovered hidden/deleted files and extracted hidden images.",
+      "maxSelections": 2,
+      "category": "Digital Forensics",
+      "difficulty": null,
+      "technologies": []
+    },
+    {
+      "id": "ps020",
+      "title": "HR / Employee Management Module",
+      "description": "• Face recognition-based attendance: employees' faces are recognized in a specific location to mark presence automatically.\n• Track number of days present, total working hours per day/week/month.\n• Leave application & approval workflow.\n• Pay slip downloads.\n• Announcements, document request system, calendar of events/holidays, recent activity logs.",
+      "maxSelections": 5,
+      "category": "Enterprise Apps",
+      "difficulty": null,
+      "technologies": []
+    },
+    {
+      "id": "ps021",
+      "title": "Digital Marketing / Agency Module",
+      "description": "• A public facing website for the business/agency, showcasing services (e.g. SaaS, web design, graphic design, marketing).\n• Built with only HTML, CSS, JavaScript, PHP (no external JS/CSS animation libraries).\n• Animations hand-coded.\n• Ability for business clients to upload their brand logo + type of business, and in response the system generates a basic website template or poster suited to them.\n• Contact form that can send messages to their WhatsApp.\n• Admin dashboard to collect user leads/data, track which pages/services are viewed, track traffic.\n• Portfolio page that is clean, well laid out, responsive design.",
+      "maxSelections": 5,
+      "category": "Web Apps",
+      "difficulty": null,
+      "technologies": []
+    },
+    {
+      "id": "ps022",
+      "title": "Learning Support / AI Twin Bot Module",
+      "description": "• A twin bot AI assistant students can consult when their mentor is unavailable.\n• Students ask questions; bot answers coherently and can generate additional explanations or examples.\n• Option to generate a PDF document that summarizes answers / explanations for deeper understanding.\n• Tracks the topics the student has covered to help tailor responses.",
+      "maxSelections": 5,
+      "category": "EdTech/AI",
+      "difficulty": null,
+      "technologies": []
+    },
+    {
+      "id": "ps023",
+      "title": "Retail & Billing / Inventory Module (EC-BMS)",
+      "description": "• Product inventory management: listing products, tracking stock quantities, adjusting stock after each sale.\n• Billing / invoice generation when products sold; apply codes, taxes, discounts.\n• Track product sales over time; generate reports (daily, weekly, monthly).\n• Predictive insights / suggestions to increase sales: slow-moving products, bundling, special offers.\n• System to send special offers/promotions to customers.",
+      "maxSelections": 5,
+      "category": "Retail/ERP",
+      "difficulty": null,
+      "technologies": []
+    },
+    {
+      "id": "ps024",
+      "title": "Secure Banking Transaction System with JWT Authentication",
+      "description": "Problem Statement: Design and implement a secure banking API system that handles real-time fund transfers, account balance checks, and transaction history. The system must implement JWT-based authentication with access tokens (15-minute expiry) and refresh tokens (7-day expiry).\nRequirements:\nImplement user login endpoint that returns both access and refresh tokens\nCreate protected endpoints for: balance inquiry, fund transfer, transaction history, and beneficiary management\nImplement token refresh mechanism without requiring re-login\nHandle concurrent transaction requests to prevent race conditions\nImplement rate limiting (max 100 requests per minute per user)\nAdd real-time transaction notifications using WebSockets\nEnsure atomic transactions (transfer should debit one account and credit another as a single operation)\nImplement token blacklisting for logout functionality\nAdd 2FA verification for high-value transactions (>$10,000)\nBonus Challenges:\nImplement token rotation (issue new refresh token on each refresh)\nAdd device fingerprinting to bind tokens to specific devices\nImplement suspicious activity detection (multiple failed auth attempts)",
+      "maxSelections": 2,
+      "category": "Banking/FinTech",
+      "difficulty": null,
+      "technologies": []
+    },
+    {
+      "id": "ps025",
+      "title": "Real-Time Collaborative Task Management with GraphQL",
+      "description": "Problem Statement: Build a GraphQL API for a collaborative project management tool where multiple team members work on tasks simultaneously. The system must support real-time updates using GraphQL subscriptions.\nRequirements:\nImplement GraphQL queries for: projects, tasks, comments, team members, and activity logs\nCreate mutations for: creating/updating tasks, assigning team members, adding comments, changing task status\nImplement GraphQL subscriptions for:\nReal-time task updates (when anyone edits a task)\nNew comment notifications\nStatus change alerts\nTeam member presence (online/offline status)\nSupport complex filtering (e.g., all high-priority tasks assigned to me in active projects)\nImplement field-level authorization (team members can't see salary information, only admins can delete projects)\nAdd pagination for large datasets with cursor-based pagination\nImplement DataLoader pattern to prevent N+1 query problems\nSupport optimistic UI updates with proper error handling\nBonus Challenges:\nImplement GraphQL schema stitching to combine data from multiple services\nAdd query complexity analysis to prevent abusive queries\nImplement partial updates (only send changed fields in subscriptions)",
+      "maxSelections": 2,
+      "category": "Project Management",
+      "difficulty": null,
+      "technologies": []
+    },
+    {
+      "id": "ps026",
+      "title": "Multi-Tenant SaaS API with Usage-Based Billing",
+      "description": "Problem Statement: Create a RESTful API for a multi-tenant SaaS platform (e.g., email marketing service) that tracks API usage per tenant and enforces plan-based rate limits and quotas.\nRequirements:\nImplement tenant isolation (each organization's data is completely separate)\nCreate tiered subscription plans:\nStarter: 1,000 API calls/day, 5 team members\nProfessional: 10,000 API calls/day, 20 team members\nEnterprise: Unlimited calls, unlimited members\nBuild endpoints for: campaigns, contacts, email templates, analytics, and webhooks\nImplement real-time usage tracking and quota enforcement\nReturn usage headers in every response: X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset\nCreate webhook system for event notifications (email sent, link clicked, unsubscribed)\nImplement API versioning (support /v1/ and /v2/ simultaneously)\nAdd batch operations endpoint (create 1000 contacts in one request)\nImplement idempotency keys to prevent duplicate operations\nCreate comprehensive audit logs for compliance\nBonus Challenges:\nImplement API key management (allow tenants to generate/revoke multiple API keys)\nAdd usage-based billing calculations (export billing data for exceeded quotas)\nImplement dynamic rate limiting based on current server load\nCreate a sandbox environment for each tenant to test integrations",
+      "maxSelections": 2,
+      "category": "SaaS/API",
+      "difficulty": null,
+      "technologies": []
+    },
+    {
+      "id": "ps027",
+      "title": "Decentralized Cloud Storage",
+      "description": "A distributed file storage system where users rent out their unused hard drive space.\nBenefits include:\nLower costs than centralized cloud providers\nEnhanced privacy through encryption and distribution\nNo single point of failure\nUsers earn tokens for providing storage\nCensorship-resistant data storage",
+      "maxSelections": 2,
+      "category": "Decentralized Storage",
+      "difficulty": null,
+      "technologies": []
+    },
+    {
+      "id": "ps028",
+      "title": "Decentralized Freelance Escrow Platform",
+      "description": "A trustless marketplace for freelancers and clients where smart contracts hold payments and release them based on milestone completion or dispute resolution through decentralized arbitration.\nNo platform fees (unlike Upwork/Fiverr taking 20%)\nReputation system stored on-chain\nAutomated payments upon work delivery\nCommunity-based dispute resolution",
+      "maxSelections": 2,
+      "category": "Decentralized Marketplace",
+      "difficulty": null,
+      "technologies": []
+    },
+    {
+      "id": "ps029",
+      "title": "Luxury Goods Provenance Tracking",
+      "description": "Anti-counterfeiting system for high-end products (watches, handbags, sneakers) with verifiable authenticity and ownership history.\nEach item gets a unique blockchain identity at manufacture\nTrack entire ownership chain (useful for resale)\nProve authenticity instantly via QR code\nCombat fake luxury goods market\nWarranty and repair history tracking",
+      "maxSelections": 2,
+      "category": "Luxury/Blockchain",
+      "difficulty": null,
+      "technologies": []
+    },
+    {
+      "id": "ps030",
+      "title": "WorkLedger: Immutable Workflow Tracking for the Modern Workplace",
+      "description": "Problem Statement:\nIn most existing workflow management systems, task submissions often lack clarity, reviews are biased or opaque, and rewards are distributed unfairly. There is no reliable way to verify whether evaluations are genuine or if records have been altered, leading to disputes, demotivation, and loss of trust among users. Therefore, there is a need for a transparent, secure, and tamper-proof system that ensures fairness, accountability, and traceability in every stage of the task management process.\nObjectives (Short Version – 3 Points)\n1. Ensure Transparency & Fairness: Implement blockchain-style proof trails and double-blind reviews to make task submissions and evaluations secure and unbiased.\n2. Dynamic Reward & Feedback System: Automatically calculate points based on effort, quality, and timeliness, while providing line-level feedback and resubmission options.\n3. Admin & User Management: Provide dashboards for admins and users to track tasks, reviews, rewards, and maintain a secure, traceable workflow.",
+      "maxSelections": 2,
+      "category": "Workflow Management",
+      "difficulty": null,
+      "technologies": []
+    },
+    {
+      "id": "ps031",
+      "title": "Personalized Learning Path Generator",
+      "description": "Problem: Many students struggle with generic courses that don't match their skills.\nChallenge: Build an AI system that analyzes a student's past performance, interests, and learning style to generate a personalized learning path with course recommendations, quizzes, study schedules and provides instant explanations, examples, or hints.\nDeliverables:\n• Adaptive learning recommendations\n• AI-generated quiz questions\n• Progress tracking dashboard\n• Context-aware doubt resolution\n• Ability to handle multiple subjects/topics\n• Integration with text, video, and image-based content",
+      "maxSelections": 2,
+      "category": "EdTech/AI",
+      "difficulty": null,
+      "technologies": []
+    },
+    {
+      "id": "ps032",
+      "title": "AI-Powered Real-Time Fraud & Identity Theft Platform",
+      "description": "Problem:\nUsers often lack awareness of identity theft risks and preventive measures. Additionally, fraud detection is usually reactive, and users have limited exposure to real-time scenarios in banking, e-commerce, and digital identity management.\nChallenge:\nDevelop an AI-driven platform that detects and prevents identity theft and fraud. The platform should simulate real-time scenarios, including unusual login patterns, fake documents, suspicious transactions, and e-commerce scams. Users should be able to practice AI-guided detection and decision-making while receiving personalized feedback.\nDeliverables:\n● Simulated identity theft and fraud cases\n● Live scenario simulations with AI-guided feedback\n● Interactive detection and preventive exercises\n● Decision-making scoring system\n● Personalized modules and risk assessment quizzes",
+      "maxSelections": 2,
+      "category": "Fraud Detection",
+      "difficulty": null,
+      "technologies": []
+    },
+    {
+      "id": "ps033",
+      "title": "IoT-Based Child Safety Tracker",
+      "description": "Problem & Challenge:\nChildren in crowded areas risk getting lost. Develop an IoT system that tracks children in real time, detects when they leave safe zones, and notifies guardians instantly. The system should be accurate, low-power, and reliable.\nObjectives & Scope:\n● Wearable devices using GPS, RFID, BLE/LoRa for real-time tracking\n● Geofencing alerts for safe-zone breaches\n● Mobile/web platform for monitoring and notifications\n● Optimize low power consumption and validate through simulation and real-world testing",
+      "maxSelections": 2,
+      "category": "IoT/Safety",
+      "difficulty": null,
+      "technologies": []
+    },
+    {
+      "id": "ps034",
+      "title": "Zero-Day Attack Prediction in IoT Networks",
+      "description": "Background: IoT devices often remain unpatched and are exploited via zero-day vulnerabilities. Most IDS systems detect only after compromise.\nChallenge: Design an anomaly-based IDS that predicts zero-day exploitation attempts using real-time IoT telemetry.\nExpected Outcome: Lightweight IDS prototype deployable on IoT/edge devices.\nDatasets:\nTON_IoT Dataset – https://research.unsw.edu.au/projects/toniot-datasets\nTON_IoT Kaggle Subset – https://www.kaggle.com/datasets/programmer3/ton-iot-network-intrusiondataset\nBoT-IoT Dataset – https://research.unsw.edu.au/projects/bot-iot-dataset",
+      "maxSelections": 2,
+      "category": "IoT Security",
+      "difficulty": null,
+      "technologies": []
+    }
+  ],
+  "registrations": []
+}

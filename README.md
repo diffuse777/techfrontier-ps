@@ -1,36 +1,154 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# TechFrontier Problem Statements Viewer
 
-## Getting Started
+A modern web application built with Next.js 15, TypeScript, and shadcn/ui to display team registrations and their problem statements for the TechFrontier hackathon.
 
-First, run the development server:
+## 🚀 Features
 
+- **66 Teams Display**: View all registered teams with their problem statements
+- **Search Functionality**: Real-time search across team names, leaders, and problem statements
+- **Detailed Problem Descriptions**: Complete problem statement details from OWASP and other tracks
+- **Dark Mode Support**: Automatic dark mode with system preferences
+- **Responsive Design**: Works seamlessly on desktop, tablet, and mobile devices
+- **Modern UI**: Built with shadcn/ui components and Tailwind CSS
+
+## 📋 Tech Stack
+
+- **Framework**: Next.js 15.5.4 with App Router
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS v4
+- **UI Components**: shadcn/ui (Radix UI)
+- **Icons**: Lucide React
+- **Runtime**: Node.js 24.9.0
+
+## 🛠️ Getting Started
+
+### Prerequisites
+
+- Node.js 20+ or Node.js 24.9.0
+- npm, yarn, pnpm, or bun
+
+### Installation
+
+1. Clone the repository:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone <your-repo-url>
+cd techfrontier-ps
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Install dependencies:
+```bash
+npm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. Run the development server:
+```bash
+npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+4. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-## Learn More
+## 📦 Build for Production
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run build
+npm start
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🚀 Deploy on Vercel
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+This project is optimized for Vercel deployment with the following configurations:
 
-## Deploy on Vercel
+### Option 1: Deploy via Vercel CLI
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. Install Vercel CLI:
+```bash
+npm install -g vercel
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+2. Deploy:
+```bash
+vercel
+```
+
+3. Follow the prompts to complete deployment.
+
+### Option 2: Deploy via Vercel Dashboard
+
+1. Push your code to GitHub, GitLab, or Bitbucket
+2. Go to [Vercel Dashboard](https://vercel.com/new)
+3. Import your repository
+4. Vercel will automatically detect Next.js and configure settings
+5. Click "Deploy"
+
+### Environment Variables (if needed)
+
+No environment variables are required for this project as it uses static data.
+
+## 📁 Project Structure
+
+```
+techfrontier-ps/
+├── app/
+│   ├── page.tsx          # Main application page
+│   ├── layout.tsx        # Root layout
+│   └── globals.css       # Global styles
+├── components/
+│   └── ui/               # shadcn/ui components
+├── data/
+│   ├── teams.ts          # Team registration data
+│   ├── problemDescriptions.ts  # Problem statement descriptions
+│   └── data.json         # Complete problem statements data
+├── lib/
+│   └── utils.ts          # Utility functions
+├── next.config.ts        # Next.js configuration (Vercel optimized)
+├── vercel.json           # Vercel deployment configuration
+└── package.json          # Project dependencies
+
+```
+
+## 🎨 Features Breakdown
+
+### Search & Filter
+- Real-time search across all team data
+- Filters by team name, leader name, problem statement, and team number
+- Shows count of filtered results
+
+### Statistics Dashboard
+- Total teams registered (66)
+- Unique problem statements (34)
+
+### Team Cards
+- Team number badge
+- Team name and leader information
+- Complete problem statement with full description
+- Expandable details with requirements and bonus challenges
+
+## 🔧 Configuration Files
+
+### next.config.ts
+- Configured with `output: 'standalone'` for Vercel optimization
+- React Strict Mode enabled
+- Image optimization enabled
+- Compression enabled
+
+### vercel.json
+- Build command: `npm run build`
+- Framework: Next.js
+- Production environment variables
+
+## 📝 License
+
+This project is created for the TechFrontier hackathon event.
+
+## 👥 Contributors
+
+- Developed for TechFrontier hackathon participants
+- Problem statements from OWASP and various tech tracks
+
+## 🐛 Issues & Support
+
+For issues or questions, please contact the hackathon organizers.
+
+---
+
+**Built with ❤️ using Next.js and shadcn/ui**
